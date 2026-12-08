@@ -14,7 +14,43 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      book_review_submissions: {
+        Row: {
+          additional_message: string | null
+          author_name: string
+          book_title: string
+          created_at: string
+          email: string
+          genre: string
+          goodreads_book_url: string
+          id: string
+          short_description: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          additional_message?: string | null
+          author_name: string
+          book_title: string
+          created_at?: string
+          email: string
+          genre: string
+          goodreads_book_url: string
+          id?: string
+          short_description?: string | null
+        }
+        Update: {
+          additional_message?: string | null
+          author_name?: string
+          book_title?: string
+          created_at?: string
+          email?: string
+          genre?: string
+          goodreads_book_url?: string
+          id?: string
+          short_description?: string | null
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
