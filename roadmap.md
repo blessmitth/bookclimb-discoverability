@@ -1,5 +1,6 @@
 - [ ] Build the responsive BookClimb home page and supporting About, How It Works, Results, FAQ, Contact, Privacy, and Terms pages with unique metadata.
-- [ ] Use the supplied logo and brand palette; keep the proof gallery honest and make the provided Goodreads links research examples only.
+- [ ] Use the supplied logo with a transparent background and brand palette; keep the supplied Goodreads links clearly labeled as research examples.
+- [ ] Replace the empty results message with the user-provided 200+ client track record, without inventing screenshot, vote, or ranking details.
 - [ ] Implement the validated book-review form and privately store requests in Lovable Cloud; disclose that owner email delivery is not configured.
 - [ ] Add focused validation tests and verify the site, mobile navigation, and a real form submission through the UI.
 - [ ] Record the server/database architecture in AGENTS.md, review the roadmap, and commit all changes.
