@@ -89,6 +89,12 @@ const principles = [
   "No unrealistic ranking promises",
 ];
 
+const discoverySteps = [
+  { number: "01", label: "A book that fits the list", active: true },
+  { number: "02", label: "Reader adds a vote", active: false },
+  { number: "03", label: "Position may shift", active: false },
+];
+
 function HomePage() {
   return (
     <div>
@@ -120,6 +126,20 @@ function HomePage() {
             <p className="mt-4 text-sm text-muted-foreground">
               An initial suitability review. No obligation.
             </p>
+            <div className="mt-8 grid max-w-xl grid-cols-3 gap-3 border-t border-brand-line pt-5">
+              <div>
+                <p className="font-display text-2xl text-brand-purple">200+</p>
+                <p className="mt-1 text-xs leading-5 text-muted-foreground">clients supported</p>
+              </div>
+              <div>
+                <p className="font-display text-2xl text-brand-purple">Listopia</p>
+                <p className="mt-1 text-xs leading-5 text-muted-foreground">focused expertise</p>
+              </div>
+              <div>
+                <p className="font-display text-2xl text-brand-purple">Reader-led</p>
+                <p className="mt-1 text-xs leading-5 text-muted-foreground">votes and rankings</p>
+              </div>
+            </div>
           </div>
 
           <div
@@ -165,11 +185,7 @@ function HomePage() {
                   </div>
                   <ListChecks className="h-5 w-5 shrink-0 text-brand-purple" aria-hidden="true" />
                 </div>
-                {[
-                  ["01", "A book that fits the list", true],
-                  ["02", "Reader adds a vote", false],
-                  ["03", "Position may shift", false],
-                ].map(([number, label, active]) => (
+                {discoverySteps.map(({ number, label, active }) => (
                   <div
                     className="grid grid-cols-[32px_minmax(0,1fr)_20px] items-center gap-3 border-b border-brand-line px-4 py-4 last:border-b-0 sm:px-5"
                     key={number}

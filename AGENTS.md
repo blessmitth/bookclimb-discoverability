@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+
+- BookClimb form submissions are validated with a shared Zod schema and inserted only in a TanStack Start server function using the server-only Cloud client; Row Level Security and grants keep submissions unavailable to public visitors.
+- Public routes use the shared `pageHead` helper for route-specific metadata and self-referencing canonical URLs, while shared navigation/footer live in the root route shell.
+- Keep proof-gallery entries in a small content module, and publish per-book outcomes only when genuine, dated evidence has been supplied.

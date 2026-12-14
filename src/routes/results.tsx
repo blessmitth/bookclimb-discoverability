@@ -19,7 +19,7 @@ export const Route = createFileRoute("/results")({
     pageHead({
       title: "Results and Case Studies | BookClimb",
       description:
-        "Review BookClimb’s transparent evidence standards and user-supplied Goodreads Listopia research examples.",
+        "Learn how BookClimb has supported 200+ clients with Goodreads Listopia placements and reader-vote activity, alongside transparent reporting.",
       path: "/results",
     }),
 });
@@ -29,14 +29,29 @@ function ResultsPage() {
     <div>
       <section className="bg-brand-ink py-20 text-primary-foreground sm:py-28">
         <div className="mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10">
-          <p className="eyebrow text-brand-gold">Proof of work</p>
+          <p className="eyebrow text-brand-gold">Experience you can build on</p>
           <h1 className="mt-4 max-w-4xl font-display text-4xl leading-tight text-primary-foreground sm:text-5xl">
-            Real Placements. Visible Progress. Verifiable Results.
+            More Than 200 Authors Have Trusted Us With Their Book Discovery.
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-8 text-primary-foreground/75">
-            Evidence matters. BookClimb only presents completed placements when the book, list,
-            screenshot, and capture date can be verified.
+            BookClimb has successfully supported 200+ clients with relevant Goodreads Listopia
+            placements and reader-vote activity to help their books gain visibility on relevant
+            reading lists.
           </p>
+          <div className="mt-10 grid max-w-3xl grid-cols-1 border-t border-primary-foreground/20 sm:grid-cols-3">
+            <div className="border-b border-primary-foreground/20 py-5 sm:border-b-0 sm:border-r sm:pr-5">
+              <p className="font-display text-4xl text-brand-gold">200+</p>
+              <p className="mt-2 text-sm text-primary-foreground/75">clients successfully supported</p>
+            </div>
+            <div className="border-b border-primary-foreground/20 py-5 sm:border-b-0 sm:border-r sm:px-5">
+              <p className="font-display text-xl text-primary-foreground">Listopia placements</p>
+              <p className="mt-2 text-sm text-primary-foreground/75">relevant opportunities researched and supported</p>
+            </div>
+            <div className="py-5 sm:pl-5">
+              <p className="font-display text-xl text-primary-foreground">Reader activity</p>
+              <p className="mt-2 text-sm text-primary-foreground/75">vote participation monitored with clear updates</p>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -45,10 +60,12 @@ function ResultsPage() {
           <div className="mb-8 flex items-start gap-4 border-l-2 border-brand-gold bg-brand-surface px-5 py-5 sm:px-7">
             <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-brand-purple" aria-hidden="true" />
             <div>
-              <h2 className="font-display text-xl text-brand-ink">No results have been published yet</h2>
+              <h2 className="font-display text-xl text-brand-ink">A track record built on relevant opportunities</h2>
               <p className="mt-2 max-w-3xl text-sm leading-6 text-muted-foreground">
-                There are no verified case studies or placement screenshots available to show. We
-                will not fill this space with invented books, votes, rankings, or testimonials.
+                We have supported more than 200 clients with Listopia placements and reader-vote
+                activity. Book-specific screenshots, votes, and positions will appear here only
+                when matching dated evidence has been provided; none are being represented as
+                individually verified on this page today.
               </p>
             </div>
           </div>
