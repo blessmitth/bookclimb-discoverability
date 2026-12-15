@@ -1,7 +1,9 @@
-- [ ] Build the responsive BookClimb home page and supporting About, How It Works, Results, FAQ, Contact, Privacy, and Terms pages with unique metadata.
-- [ ] Use the supplied logo with a transparent background and brand palette; keep the supplied Goodreads links clearly labeled as research examples.
-- [ ] Fix the logo’s deployed display and verify its image loads from the live preview.
-- [ ] Replace the empty results message with the user-provided 200+ client track record, without inventing screenshot, vote, or ranking details.
-- [ ] Implement the validated book-review form and privately store requests in Lovable Cloud; disclose that owner email delivery is not configured.
-- [ ] Add focused validation tests and verify the site, mobile navigation, and a real form submission through the UI.
-- [ ] Record the server/database architecture in AGENTS.md, review the roadmap, and commit all changes.
+- [x] Build the responsive BookClimb home page and supporting About, How It Works, Results, FAQ, Contact, Privacy, and Terms pages with unique metadata.
+- [x] Use the supplied logo with a transparent background and brand palette; keep the supplied Goodreads links clearly labeled as research examples.
+- [x] Fix the logo’s deployed display and verify its image loads from the live preview.
+- [x] Replace the empty results message with the user-provided 200+ client track record, without inventing screenshot, vote, or ranking details.
+- [x] Implement the validated book-review form and privately store requests in Lovable Cloud; disclose that owner email delivery is not configured.
+- [x] Add focused validation tests and verify the site, mobile navigation, and a real form submission through the UI.
+- [x] Record the server/database architecture in AGENTS.md and review the roadmap.
+- [ ] Remove the test request created during browser verification so it is not mistaken for a real client lead.
+- [ ] Commit all changes.
